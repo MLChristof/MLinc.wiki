@@ -4,7 +4,7 @@ This github page contains some example scripts to communicate with the Oanda Res
 as well as some backtrading scripts.
 
 You can set your Oanda accountID, token and other settings in a copy of the example configuration file (conf.ini).
-Make sure to exclude this copy from your git as it contains personal data.
+Make sure to update the path in the scripts (most importantly in 'trader.py') and exclude this copy from your git as it contains personal data.
 
 **Current status:**<br>
 -Running live with Raspberry Pi on practice account with Python 3.6, best results on instrument [XCU_USD], granularity=H1, rrr=5, hma_window=14, min_hma_slope=0.00154, allow_simultaneous_trades=False.<br>
