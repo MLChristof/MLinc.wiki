@@ -6,11 +6,11 @@ as well as some backtrading scripts.
 You can set your Oanda accountID, token and other settings in a copy of the example configuration file (conf.ini).
 Make sure to exclude this copy from your git as it contains personal data.
 
-**Current status: **
+**Current status: **<br>
 -Running live with Raspberry Pi on practice account with Python 3.6, best results on instrument [XCU_USD], granularity=H1, rrr=5, hma_window=14, min_hma_slope=0.00154, allow_simultaneous_trades=False.<br>
 -The algorithm & scripts are not suitable to run on account with real money, unless your goal is to lose money.
 
-**Background info on autotrade strategy 'Baconbuyer':**
+**Background info on autotrade strategy 'Baconbuyer':**<br>
 -This algorithm uses the Hull Moving Average (HMA) to go long or short on respectively a local minimum or maximum.<br>
 -The Stop Loss is automatically set with each trade on the maximum/minimum of the HMA (if sl_multiplier=1 in conf.ini).<br>
 -The HMA period can be set in the conf file.<br>
