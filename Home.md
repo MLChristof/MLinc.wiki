@@ -17,7 +17,7 @@ Make sure to exclude this copy from your git as it contains personal data.
 -The risk to return ratio (rrr) can also be set in the configuration file and is used to set the Take Profit <br>
 -The lot size is calculated from the set max_exposure_percent in the conf.ini file: the percentage of your account balance you would lose per trade. The amount you win is this amount divided by rrr.<br>
 
-Tips:
+**Tips:**<br>
 -Use the pi's scheduler to program cron jobs (testing with 1 minute past the hour on week days)<br>
 -Schedule the 'close_all_positions.py' near closing of the market to prevent holding positions over the weekend as the opening on Monday may be far beyond the set Stop Loss. 
 
